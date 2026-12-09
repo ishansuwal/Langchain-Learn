@@ -1,0 +1,15 @@
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.env
+
+# Ignore all PDF files
+*.pdf
+
+
+# IDE
+.vscode/

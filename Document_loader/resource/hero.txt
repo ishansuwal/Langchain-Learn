@@ -1,0 +1,4 @@
+This is a hero text
+For checking
+the correctness of
+new files
